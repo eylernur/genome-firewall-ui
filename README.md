@@ -1,7 +1,5 @@
 # Moved
 
-The Svelte UI now lives inside the main repo:
+UI is now in **https://github.com/eylernur/genowall** under `ui/`.
 
-**https://github.com/eylernur/genome-firewall** → folder `ui/`
-
-Import **that** repo on Vercel (one project). This repository is obsolete for deploy.
+This repo is obsolete.
