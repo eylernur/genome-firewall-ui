@@ -83,7 +83,10 @@
   {/if}
 
   {#if loading}
-    <p class="status" aria-live="polite">Annotating genome and predicting…</p>
+    <p class="status" aria-live="polite">
+      Annotating genome with AMRFinderPlus and predicting… this can take 1–2 minutes on the
+      live API.
+    </p>
   {/if}
 
   {#if report}
